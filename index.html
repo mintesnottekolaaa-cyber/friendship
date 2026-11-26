@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ለየዚን — እውነተኛ 3D የጓደኝነት ስጦታ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="scene-3d" aria-hidden="true">
+    <div class="grid-floor-3d"></div>
+    <div class="floating-cube-3d">
+      <div class="face front">3D</div>
+      <div class="face back">የዚን</div>
+      <div class="face right">ወዳጅ</div>
+      <div class="face left">ትዝታ</div>
+      <div class="face top">✨</div>
+      <div class="face bottom">🤝</div>
+    </div>
+  </div>
+
+  <main class="container-3d">
+    <header class="hero-3d" data-tilt="18">
+      <div class="badge-3d">🧊 እውነተኛ 3D ስጦታ ለየዚን 🧊</div>
+      <h1>እውነተኛ ጓደኝነት — ልዩ የ3D መታሰቢያ ለየዚን</h1>
+      <p class="subtitle">መዳፊቱን ያንቀሳቅሱ ወይም የ3D መቆጣጠሪያ ቁልፎችን ይጠቀሙ — ሁሉም በ3D ይሽከረከራሉ</p>
+    </header>
+
+    <!-- 3D Music & 3D Controls -->
+    <section class="music-3d-wrap">
+      <div class="music-card-3d" id="musicCard" data-tilt="16">
+        <div class="cube-mini-3d" id="musicCube">
+          <span>♪</span>
+        </div>
+        <div class="music-meta">
+          <div class="track-label">🎵 3D የሙዚቃ ስጦታ</div>
+          <div class="track-title">friendship-gift/samrawi.mp3</div>
+          <div class="track-status" id="musicStatus">ሙዚቃውን ለማጫወት «ሙዚቃ አጫውት» ይጫኑ</div>
+        </div>
+        <div class="music-controls">
+          <button class="btn-3d" id="toggleMusicBtn" type="button">▶ ሙዚቃ አጫውት</button>
+          <button class="btn-3d btn-secondary-3d" id="spinAllBtn" type="button">⟳ 3D አሽከርክር</button>
+          <button class="btn-3d btn-secondary-3d" id="resetTiltBtn" type="button">↺ አስተካክል</button>
+        </div>
+      </div>
+      <audio id="giftAudio" src="friendship-gift/samrawi.mp3" loop preload="metadata"></audio>
+    </section>
+
+    <!-- 3D Interactive Photo Stage -->
+    <section class="stage-3d-section" aria-label="የ3D ፎቶ መድረክ">
+      <div class="section-header-3d">
+        <h2>🧊 የ3D ፎቶ ቀለበት (3D Carousel)</h2>
+        <div class="stage-btns">
+          <button class="btn-3d btn-small-3d" id="prev3dBtn" type="button">◀ ወደ ኋላ</button>
+          <button class="btn-3d btn-small-3d" id="next3dBtn" type="button">ወደ ፊት ▶</button>
+        </div>
+      </div>
+
+      <div class="carousel-viewport-3d">
+        <div class="carousel-ring-3d" id="carouselRing3d"></div>
+      </div>
+    </section>
+
+    <!-- 3D Message -->
+    <section class="message-stage-3d" aria-label="የጓደኝነት መልእክት">
+      <div class="section-header-3d">
+        <h2>📜 የጓደኝነት መልእክት</h2>
+        <span>በ3D ካርድ ላይ መዳፊት ያንቀሳቅሱ</span>
+      </div>
+
+      <article class="message-card-3d" data-tilt="12">
+        <div class="message-paragraphs">
+          <p>
+            ጓደኝነት ማለት እንዲው በጥሬ ትርጉሙ ስንመለከተው አብሮ መብላት አብሮ መጠጣት አብሮ መዋል ወዘተ... የሚሉ ትርጉሞችን እንሰጠዋለን።
+            ይህን ትርጉም ከተስማማንበት ደግሞ ጌታችንና ሐዋርያት ጓደኛሞች ነበሩ ብንል ድፍረት አይሆንብንም ምክንያቱም አሁን ከሰጠነው ትርጉምም በተለየ መልኩ ስለሆነ ግንኙነታቸው አብረውት ነበር የሚውሉት የሚበሉት የሚጠጡት። ተአምራትን ሲያደርግ ድንቅን ሲፈፅም ይመለከቱት ነበር።
+          </p>
+
+          <p>
+            የጴጥሮስን ጓደኝነት ለአብነት ብንመለከት ቀዳሚነት ሁል ግዜ ከፊት መሆኑን ለጌታው ለማሳየት የሚጥር የሚተጋ ከፊት መቅደምን የሚፈልግ ፍቅሩን ለመግለጽ የሚቸኩል የዋህ ጓደኛ ነው ማለት እንችላለን።
+          </p>
+
+          <p>
+            ጌታው ማን ትሉኛላቹ ሲል ከደቀመዛሙርቱ ሁሉ ቀድሞ አንተ የህያው የእግዚአብሔር ልጅ ነህ ብሎ የመለሰ ፤ ጌታው እንደሚሰቀል ሲናገር አይሁንብህ ያለ ፤ አሳልፎ ስለመስጠት ሲወራም ሁሉም ቢክድህ እኔ ግን አልክድህም ያለ ወዳጅ ነበር ግን የመከራው ቀን ላይ ቀድሞ የወደቀ የጓደኝነት ሚዛን የሳተ ነገርን ያደረገ ጓደኛ ሆነ።
+          </p>
+
+          <p>
+            በሌላ በኩል ደግሞ እንደ ቅዱስ ዮሐንስ ያለ ጓደኝነት አለ በተድላው በደስታው ወራት አብሮ መሆን ብቻ ሳይሆን በመከራው በችግሩ ወቅት አብሮ ከመከራው ከመስቀሉ ስር መገኘት እንዳለብን የሚያሳይ የሚያስገነዝብ አብረን በመገኘታችንም ሽልማትን እንደምናገኝ የሚያመለክት ጓደኝነት። ቅዱስ ዮሐንስ መስቀሉ ስር በመገኘቱ መከራው ስር በመቆሙ እናትን በሽልማት ተቀበለ።
+          </p><div class="verse-box-3d" data-tilt="14">
+            <div class="verse-quote">“ወዳጅ በዘመኑ ሁሉ ይወድዳል፤ ወንድምም ለመከራ ይወለዳል።”</div>
+            <div class="verse-ref">ምሳሌ 17፥17</div>
+          </div>
+
+          <div class="source-box-3d" data-tilt="12">
+            ለወንድሙ ሕይወቱን አሳልፎ የሚሰጥ ሰው፣ በሥራው ክርስቶስን ይኮርጃል። እውነተኛ ወዳጅነት የሚለካው በንግግር ሳይሆን፣ ባንተ ላይ የደረሰውን መከራ ወዳጅህ በትከሻው ተሸክሞ ሲያወጣህ ነው። ፍቅር ሲጠናከር፣ 'የእኔ' የሚባለው ነገር ሁሉ ለወንድምህ አገልግሎት ይውላል።
+            <span class="source-tag">ምንጭ፦ ቅዱስ ዮሐንስ አፈወርቅ፣ "በማቴዎስ ወንጌል ትርጓሜ ላይ የተሰጠ ስብከት" (Homily 77 on Matthew).</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- 3D Photo Grid -->
+    <section aria-label="የ3D ፎቶ ስብስብ">
+      <div class="section-header-3d">
+        <h2>🖼️ ሁሉም 9ኙ ፎቶዎች በ3D ካርድ (friendship-gift)</h2>
+        <span>ፎቶ ላይ ሲጫኑ ትልቅ 3D እይታ ይከፈታል</span>
+      </div>
+      <div class="gallery-grid-3d" id="galleryGrid3d"></div>
+    </section>
+  </main>
+
+  <div class="lightbox-3d" id="lightbox3d" role="dialog" aria-modal="true" aria-label="የ3D ፎቶ እይታ">
+    <div class="lightbox-stage-3d" id="lightboxStage3d">
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-bar">
+        <div class="lightbox-title" id="lightboxTitle"></div>
+        <button class="close-btn-3d" id="closeLightboxBtn" type="button">✕ ዝጋ</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
